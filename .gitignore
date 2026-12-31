@@ -1,0 +1,4 @@
+node_modules
+dist
+public/companies.json
+.DS_Store
